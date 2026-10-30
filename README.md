@@ -153,14 +153,13 @@ pytest tests/
 ## Citation
 
 ```bibtex
-@misc{khanbayov2026iris,
-  title={IRIS: A Real-World Benchmark for Inverse Recovery and Identification of Physical Dynamic Systems from Monocular Video},
-  author={Rasul Khanbayov and Mohamed Rayan Barhdadi and Erchin Serpedin and Hasan Kurban},
+@inproceedings{khanbayov2026iris,
+  title={Iris: A real-world benchmark for inverse recovery and identification of physical dynamic systems from monocular video},
+  author={Khanbayov, Rasul and Barhdadi, Mohamed Rayan and Serpedin, Erchin and Kurban, Hasan},
+  booktitle={European Conference on Computer Vision},
+  pages={366--383},
   year={2026},
-  eprint={2603.16432},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2603.16432},
+  organization={Springer}
 }
 ```
 
