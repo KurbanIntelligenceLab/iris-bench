@@ -8,10 +8,11 @@
 </p>
 
 <p><strong><sup>*</sup>Equal contribution</strong></p>
-<p><strong>Accepted to ECCV 2026 🎉</strong></p>
+<p><strong>Accepted to <a href="https://link.springer.com/chapter/10.1007/978-3-032-37324-3_20">ECCV 2026</a> 🎉</strong></p>
 
 <p>
-  <a href="https://arxiv.org/pdf/2603.16432"><img src="assets/arxiv-link-logo.svg" alt="arXiv" width="18" height="18" align="absmiddle"> <strong>Paper (arXiv)</strong></a> ·
+  <a href="https://link.springer.com/chapter/10.1007/978-3-032-37324-3_20">📄 <strong>Paper (ECCV 2026)</strong></a> ·
+  <a href="https://arxiv.org/abs/2603.16432"><img src="assets/arxiv-link-logo.svg" alt="arXiv" width="18" height="18" align="absmiddle"> <strong>arXiv</strong></a> ·
   <a href="https://kurbanintelligencelab.github.io/iris-bench/"><img src="assets/project-page-logo.svg" alt="Project page" width="18" height="18" align="absmiddle"> <strong>Project Page</strong></a> ·
   <a href="https://huggingface.co/datasets/rasulkhanbayov/IRIS"><img src="gifs/huggingface-logo.svg" alt="Hugging Face" width="19" height="18" align="absmiddle"> <strong>Dataset</strong></a>
 </p>
@@ -158,6 +159,7 @@ pytest tests/
   author={Khanbayov, Rasul and Barhdadi, Mohamed Rayan and Serpedin, Erchin and Kurban, Hasan},
   booktitle={European Conference on Computer Vision},
   pages={366--383},
+  doi={10.1007/978-3-032-37324-3_20},
   year={2026},
   organization={Springer}
 }
